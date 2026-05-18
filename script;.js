@@ -1,13 +1,16 @@
-let opcao;
+let soma = 0;
+let quantidade = 0;
+let numero;
 
 do {
-    opcao = prompt("Menu:\n1 - Inserir produto\n2 - Lista produtos\n3 - Sair");
+    numero = Number(prompt("Digite um número (0 para sair):"));
 
-    if (opcao == "1") {
-        alert("Produto inserido!");
-    } else if (opcao == "2") {
-        alert("Listando produtos...");
+    if (numero != 0) {
+        soma = soma + numero;
+        quantidade = quantidade + 1;
     }
-} while (opcao != "3");
+} while (numero !=0);
 
-alert("Sistema encerrado!");
+let media = soma / quantidade;
+
+alert(`Quantidade de números: ${quantidade}\nSoma total: ${soma}\nMédia: ${media}`);
