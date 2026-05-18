@@ -1,9 +1,10 @@
-let mensagem = " ";
-let soma = 0;
+let num = Number(prompt("Insira um número: "));
+let ResFinal = "";
 
 for (let i = 1; i <= 10; i++) {
-    soma = soma + i;
-    mensagem += (`${soma - 1} + ${1} = ${soma}; `)
+    let calculo = num * i
+
+    ResFinal += `${num} * ${i} = ${calculo}\n`
 }
 
-alert(mensagem);
+alert(`A tabuada do ${num} é: \n${ResFinal}`); 
