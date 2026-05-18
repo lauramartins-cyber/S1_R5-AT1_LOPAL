@@ -1,10 +1,13 @@
-let num = Number(prompt("Insira um número: "));
-let ResFinal = "";
+let opcao;
 
-for (let i = 1; i <= 10; i++) {
-    let calculo = num * i
+do {
+    opcao = prompt("Menu:\n1 - Inserir produto\n2 - Lista produtos\n3 - Sair");
 
-    ResFinal += `${num} * ${i} = ${calculo}\n`
-}
+    if (opcao == "1") {
+        alert("Produto inserido!");
+    } else if (opcao == "2") {
+        alert("Listando produtos...");
+    }
+} while (opcao != "3");
 
-alert(`A tabuada do ${num} é: \n${ResFinal}`); 
+alert("Sistema encerrado!");
